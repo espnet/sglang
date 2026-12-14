@@ -37,7 +37,7 @@ SGLang's model registry:
 | SGLang file | ESPnet module |
 | --- | --- |
 | `espnet_owsm.py` | `espnet2.s2t.rl.sglang_model` |
-| `espnet_bagpiper.py` | `espnet2.speechlm.model.speechlm.rl.bagpiper.sglang_model` |
+| `espnet_bagpiper.py` | `espnet3.systems.speechlm.rl.bagpiper.sglang_model` |
 | `espnet_opuslm.py` | `espnet2.speechlm.rl.sglang_model` |
 | `espnet_opuslm_multistream.py` | `espnet2.speechlm.rl.sglang_multistream` |
 
